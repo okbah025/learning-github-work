@@ -6,6 +6,6 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Show the trigger
-            - run: |
+              run: |
                 echo "Evenet name : ${{github.event_name}}"
         
