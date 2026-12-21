@@ -6,18 +6,18 @@ jobs:
         steps:
             - name: show os
               run: |
-                echo 'This is running on an $RUNNER_OS runner'
+                echo 'This is running on an {{runner.os}} runner'
     windows-echo:
         runs-on: windows-latest
         steps:
             - name: show os
               shell: bash
               run: |
-                echo 'This is running on an $RUNNER_OS runner'
+                echo 'This is running on an {{runner.os}} runner'
     mac-echo:
         runs-on: mac-latest
         steps:
             - name: show os
               shell: bash
               run: |
-                echo 'This is running on an $RUNNER_OS runner'
+                echo 'This is running on an {{runner.os}} runner'
