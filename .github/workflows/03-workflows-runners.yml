@@ -1,0 +1,25 @@
+name: 03-workflows-runners
+on:
+    push
+jobs:
+    ubuntu-echo:
+        runs-on: ubuntu
+        steps:
+            - name: show os
+              shell: bash
+              run: |
+                echo 'This is running on an $RUNNER_OS runner'
+    windows-echo:
+        runs-on: windows
+        steps:
+            - name: show os
+              shell: bash
+              run: |
+                echo 'This is running on an $RUNNER_OS runner'
+    mac-echo:
+        runs-on: mac
+        steps:
+            - name: show os
+              shell: bash
+              run: |
+                echo 'This is running on an $RUNNER_OS runner'
