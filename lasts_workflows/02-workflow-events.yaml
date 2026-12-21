@@ -1,5 +1,10 @@
 name: CI
-on: push
+on: 
+    push:
+    pull_request:
+    schedule:
+        - cron: '25 14 * * *'
+    workflow_dispatch:
 
 jobs:
     echo:
