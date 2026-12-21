@@ -9,5 +9,4 @@ jobs:
               uses: actions/checkout@v7
             - name: Printing folders
               run: |
-                cd /
                 ls
