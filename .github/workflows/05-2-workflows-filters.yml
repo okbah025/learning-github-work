@@ -1,9 +1,5 @@
 name: 05-2-workflows
-on:
-    pull_request:
-        types: closed
-        branches:
-            - main
+on: workflow_dispatch
 jobs:
     echo: 
         runs-on: ubuntu-latest
