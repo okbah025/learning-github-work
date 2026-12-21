@@ -1,0 +1,13 @@
+name: 04-workflows-actions
+on: push
+
+jobs:
+    build:
+        runs-on: ubuntu
+        steps:
+            - name: checkout code
+              uses: actions/checkout@v7
+            - name: Printing folders
+              run: |
+                cd /
+                ls
